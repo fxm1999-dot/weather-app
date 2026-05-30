@@ -1,0 +1,41 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cordova - 生成的目标平台代码（通过 cordova prepare 重新生成）
+weather-app/platforms/
+weather-app/www/
+weather-app/plugins/
+!weather-app/www/img/
+
+# Android Studio / Gradle
+weather-app/platforms/android/.gradle/
+weather-app/platforms/android/build/
+weather-app/platforms/android/app/build/
+weather-app/platforms/android/CordovaLib/build/
+weather-app/platforms/android/local.properties
+weather-app/platforms/android/keyStore
+
+# iOS / Xcode
+weather-app/platforms/ios/build/
+weather-app/platforms/ios/App/build/
+weather-app/platforms/ios/*.xcworkspace/xcuserdata/
+weather-app/platforms/ios/Pods/
+weather-app/platforms/ios/.gitignore
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
